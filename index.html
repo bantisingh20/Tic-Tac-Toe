@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <div>
+    <h2>Tic Tac Toe</h2>
+  </div>
+
+  <header>
+    <form id="container">
+      <input type="text" onclick="b1(); my()" id="a1" readonly />
+      <input type="text" onclick="b2(); my()" id="a2" readonly />
+      <input type="text" onclick="b3(); my()" id="a3" readonly />
+      <input type="text" onclick="b4(); my()" id="a4" readonly />
+      <input type="text" onclick="b5(); my()" id="a5" readonly />
+      <input type="text" onclick="b6(); my()" id="a6" readonly />
+      <input type="text" onclick="b7(); my()" id="a7" readonly />
+      <input type="text" onclick="b8(); my()" id="a8" readonly />
+      <input type="text" onclick="b9(); my()" id="a9" readonly /><br>
+    </form>
+    <div>
+      <button onclick="reset()">Reset</button>
+    </div>
+    <p>Turn: <span id="print"></span></p>
+  </header>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
